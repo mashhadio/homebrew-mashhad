@@ -3,12 +3,12 @@ cask "mashhad" do
   # substitutes into the url below as #{arch}.
   arch arm: "arm64", intel: "x64"
 
-  version "1.0.19"
+  version "1.0.20"
 
   # Refresh both on every release, from the published assets:
   #   shasum -a 256 Mashhad-arm64.dmg Mashhad-x64.dmg
-  sha256 arm:   "9a202ee4b4b91301fcb5e3877b3d2924c1fc71dcdf25976d7c9d445dc2197a61",
-         intel: "a342961400c0f2af8835a32c275750e21a4c7ae5368294a6c767b4f9c70102ab"
+  sha256 arm:   "06710c150f76c1dda6afca9c1e423e9b2342503ea46aaae35895ffa67dcb18cc",
+         intel: "24dd3c01671b4118934f56891c834ce06d5bda6d0d28472e4a95898cf54ad503"
 
   # Attached to the tagged release in the public mashhad-releases repo, so Homebrew can
   # verify the sha256 against a URL that never changes under it. The filename carries no
@@ -21,11 +21,11 @@ cask "mashhad" do
   desc "Screen recorder with cursor-tracking smooth zoom and mic noise cleanup"
   homepage "https://mashhad.io"
 
-  # 1.0.13 moved to Electron 39, which needs macOS 12; on 11 the app would install and
-  # then refuse to open. The symbol form means "Monterey or later". (The old
+  # 1.0.20 moved to Electron 45, which needs macOS 13; on 12 the app would install and
+  # then refuse to open. The symbol form means "Ventura or later". (The old
   # `:catalina` floor was dropped: Homebrew disabled it outright, failing to load the
   # cask, "There is no replacement".)
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   # The bundle inside the .dmg is "Mashhad.app" (electron-builder falls back to
   # `executableName` for the bundle filename because productName is non-ASCII).
