@@ -3,12 +3,12 @@ cask "mashhad" do
   # substitutes into the url below as #{arch}.
   arch arm: "arm64", intel: "x64"
 
-  version "1.0.18"
+  version "1.0.19"
 
   # Refresh both on every release, from the published assets:
   #   shasum -a 256 Mashhad-arm64.dmg Mashhad-x64.dmg
-  sha256 arm:   "393db652be6aa337e0a6e5b3da103fb9faf7dbae18bedf81a85815529dbcf235",
-         intel: "500562a85036554261ad4a029456cee4133d58fcb92cb12d034737a685066955"
+  sha256 arm:   "9a202ee4b4b91301fcb5e3877b3d2924c1fc71dcdf25976d7c9d445dc2197a61",
+         intel: "a342961400c0f2af8835a32c275750e21a4c7ae5368294a6c767b4f9c70102ab"
 
   # Attached to the tagged release in the public mashhad-releases repo, so Homebrew can
   # verify the sha256 against a URL that never changes under it. The filename carries no
